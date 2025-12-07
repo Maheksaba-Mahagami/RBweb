@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+
+  <!-- Gallery CSS -->
+  <link rel="stylesheet" href="gallery.css">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="footer.css">
+  
+</head>
+
+<body>
+   <!-- Transparent Navbar -->
+  <div id="navbar"></div>
+  <script>
+    fetch("navbar.html")
+      .then((response) => response.text())
+      .then((data) => {
+        document.getElementById("navbar").innerHTML = data;
+
+        // YAHI PE EVENT LISTENER LAGANA HAI
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("navLinks");
+
+        if (hamburger && navLinks) {
+          hamburger.addEventListener("click", () => {
+            navLinks.classList.toggle("open");
+            hamburger.classList.toggle("active");
+          });
+        }
+      });
+  </script>
+
+
+  <header class="gallery-header">
+    <h1>Our Gallery</h1>
+  </header>
+
+  <section class="gallery-container">
+    <!-- Add as many images as you want -->
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/1200x/68/fb/0b/68fb0bf0679552e0f7e67aa84a3fbf69.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/eb/c7/b3/ebc7b34ccccfbd3da9d46dec2f6c9082.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/d0/e1/38/d0e13882c780ca949b79c5918ca1ee3c.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/fc/90/7c/fc907ca46b719df3513f5f917dcb9738.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/1200x/68/fb/0b/68fb0bf0679552e0f7e67aa84a3fbf69.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/eb/c7/b3/ebc7b34ccccfbd3da9d46dec2f6c9082.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/d0/e1/38/d0e13882c780ca949b79c5918ca1ee3c.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/fc/90/7c/fc907ca46b719df3513f5f917dcb9738.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/1200x/68/fb/0b/68fb0bf0679552e0f7e67aa84a3fbf69.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/eb/c7/b3/ebc7b34ccccfbd3da9d46dec2f6c9082.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/d0/e1/38/d0e13882c780ca949b79c5918ca1ee3c.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/fc/90/7c/fc907ca46b719df3513f5f917dcb9738.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/1200x/68/fb/0b/68fb0bf0679552e0f7e67aa84a3fbf69.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/eb/c7/b3/ebc7b34ccccfbd3da9d46dec2f6c9082.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/d0/e1/38/d0e13882c780ca949b79c5918ca1ee3c.jpg" alt="Gallery Image">
+    </div>
+    <div class="gallery-item">
+      <img src="https://i.pinimg.com/736x/fc/90/7c/fc907ca46b719df3513f5f917dcb9738.jpg" alt="Gallery Image">
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <span id="closeBtn">&times;</span>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+
+  <!-- Gallery JS -->
+  <script src="gallery.js"></script>
+
+  
+  <!-- Footer Section -->
+
+  <div id="footer"></div>
+  <script>
+    fetch("footer.html")
+      .then((response) => response.text())
+      .then((data) => {
+        document.getElementById("footer").innerHTML = data;
+      });
+  </script>
+
+
+</body>
+</html>
